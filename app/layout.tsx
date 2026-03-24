@@ -25,10 +25,10 @@ const dmMono = DM_Mono({
 export const metadata: Metadata = {
   title: "Sohan Jerripothula",
   description:
-    "Entrepreneur and founder building businesses that matter. Explore my ventures, projects, and get in touch.",
+    "Explore my ventures, projects, and get in touch.",
   openGraph: {
     title: "Sohan Jerripothula",
-    description: "Entrepreneur and founder building businesses that matter.",
+    description: "Explore my ventures, projects, and get in touch.",
     type: "website",
   },
 };
