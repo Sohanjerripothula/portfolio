@@ -64,7 +64,7 @@ export default function Projects() {
             </p>
 
             <a
-              href={project.link}
+              href={`/projects/${project.slug}`}
               className="font-mono text-[0.62rem] tracking-[0.2em] uppercase text-gold no-underline inline-flex items-center gap-2.5 transition-all duration-300 hover:gap-5"
             >
               Read more →
